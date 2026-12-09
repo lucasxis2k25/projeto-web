@@ -18,8 +18,7 @@ body {
     background-color: var(--cor-fundo);
     color: #222;
 }
-
-/* Cabeçalho de navegação fixo no topo (sticky) */
+ 
 .topo {
     background-color: var(--cor-escura);
     position: sticky;
@@ -66,7 +65,7 @@ nav a.ativo {
     border-bottom: 2px solid #60a5fa;
 }
 
-/* Conteúdo principal */
+
 main {
     max-width: 1050px;
     margin: 0 auto;
@@ -86,13 +85,13 @@ main {
     color: #64748b;
 }
 
-/* Estrutura base do Bento Grid */
+
 .bento-grid {
     display: grid;
     gap: 16px;
 }
 
-/* Bento Grid - Página 1 (Início) */
+
 .bento-home {
     grid-template-columns: repeat(4, 1fr);
     grid-template-areas:
@@ -100,7 +99,7 @@ main {
         "destaque destaque bateria som"
         "frete garantia suporte som";
 }
-
+/*pagina1*/
 .area-destaque { grid-area: destaque; }
 .area-fone     { grid-area: fone; }
 .area-relogio  { grid-area: relogio; }
@@ -110,7 +109,7 @@ main {
 .area-garantia { grid-area: garantia; }
 .area-suporte  { grid-area: suporte; }
 
-/* Bento Grid - Página 2 (Produtos) */
+
 .bento-produtos {
     grid-template-columns: repeat(3, 1fr);
     grid-template-areas:
@@ -124,7 +123,7 @@ main {
 .area-prod4 { grid-area: prod4; }
 .area-prod5 { grid-area: prod5; }
 
-/* Bento Grid - Página 3 (Contato) */
+
 .bento-contato {
     grid-template-columns: repeat(3, 1fr);
     grid-template-areas:
@@ -139,7 +138,7 @@ main {
 .area-nota     { grid-area: nota; }
 .area-endereco { grid-area: endereco; }
 
-/* Estilo dos blocos (cards) do Bento Grid */
+/* Estilo dos cards do Bento Grid */
 .card {
     background-color: #fff;
     border: 1px solid var(--cor-borda);
@@ -198,7 +197,7 @@ main {
     color: #93c5fd;
 }
 
-/* Badge posicionada no canto do card (position: absolute) */
+
 .badge {
     position: absolute;
     top: 14px;
@@ -262,7 +261,7 @@ main {
     transform: scale(0.96);
 }
 
-/* Formulário da página de contato */
+/* Formulário da página  */
 .formulario {
     display: flex;
     flex-direction: column;
@@ -290,8 +289,8 @@ main {
     font-weight: 500;
 }
 
-/* Modal centralizado (usado na página de Produtos) */
-.modal-container {
+
+modal-container {
     display: none;
     position: fixed;
     top: 0;
