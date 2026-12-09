@@ -1,0 +1,367 @@
+:root {
+    --cor-escura: #0f172a;
+    --cor-primaria: #1e293b;
+    --cor-azul: #2563eb;
+    --cor-fundo: #f4f6f8;
+    --cor-borda: #e2e8f0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.5;
+    background-color: var(--cor-fundo);
+    color: #222;
+}
+
+/* Cabeçalho de navegação fixo no topo (sticky) */
+.topo {
+    background-color: var(--cor-escura);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.topo-conteudo {
+    max-width: 1050px;
+    margin: 0 auto;
+    padding: 1rem 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #fff;
+    font-size: 1.3rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #60a5fa;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+}
+
+nav a {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-weight: 500;
+    padding-bottom: 4px;
+}
+
+nav a:hover,
+nav a.ativo {
+    color: #fff;
+    border-bottom: 2px solid #60a5fa;
+}
+
+/* Conteúdo principal */
+main {
+    max-width: 1050px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem 3rem;
+}
+
+.titulo-pagina {
+    margin-bottom: 1.5rem;
+}
+
+.titulo-pagina h1 {
+    color: var(--cor-primaria);
+    margin-bottom: 0.3rem;
+}
+
+.titulo-pagina p {
+    color: #64748b;
+}
+
+/* Estrutura base do Bento Grid */
+.bento-grid {
+    display: grid;
+    gap: 16px;
+}
+
+/* Bento Grid - Página 1 (Início) */
+.bento-home {
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-areas:
+        "destaque destaque fone relogio"
+        "destaque destaque bateria som"
+        "frete garantia suporte som";
+}
+
+.area-destaque { grid-area: destaque; }
+.area-fone     { grid-area: fone; }
+.area-relogio  { grid-area: relogio; }
+.area-bateria  { grid-area: bateria; }
+.area-som      { grid-area: som; }
+.area-frete    { grid-area: frete; }
+.area-garantia { grid-area: garantia; }
+.area-suporte  { grid-area: suporte; }
+
+/* Bento Grid - Página 2 (Produtos) */
+.bento-produtos {
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-areas:
+        "prod1 prod1 prod2"
+        "prod3 prod4 prod5";
+}
+
+.area-prod1 { grid-area: prod1; }
+.area-prod2 { grid-area: prod2; }
+.area-prod3 { grid-area: prod3; }
+.area-prod4 { grid-area: prod4; }
+.area-prod5 { grid-area: prod5; }
+
+/* Bento Grid - Página 3 (Contato) */
+.bento-contato {
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-areas:
+        "sobre sobre clientes"
+        "form form nota"
+        "form form endereco";
+}
+
+.area-sobre    { grid-area: sobre; }
+.area-clientes { grid-area: clientes; }
+.area-form     { grid-area: form; }
+.area-nota     { grid-area: nota; }
+.area-endereco { grid-area: endereco; }
+
+/* Estilo dos blocos (cards) do Bento Grid */
+.card {
+    background-color: #fff;
+    border: 1px solid var(--cor-borda);
+    border-radius: 16px;
+    padding: 1.5rem;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 0.6rem;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+}
+
+.card-escuro {
+    background-color: var(--cor-primaria);
+    color: #fff;
+    border: none;
+}
+
+.card-azul {
+    background-color: var(--cor-azul);
+    color: #fff;
+    border: none;
+}
+
+.etiqueta {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-weight: bold;
+    color: var(--cor-azul);
+}
+
+.card-escuro .etiqueta {
+    color: #93c5fd;
+}
+
+.numero-grande {
+    font-size: 2.4rem;
+    font-weight: bold;
+}
+
+.preco {
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: var(--cor-azul);
+    margin: 0.3rem 0;
+}
+
+.card-escuro .preco {
+    color: #93c5fd;
+}
+
+/* Badge posicionada no canto do card (position: absolute) */
+.badge {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    background-color: #dc2626;
+    color: #fff;
+    font-size: 0.75rem;
+    font-weight: bold;
+    padding: 4px 10px;
+    border-radius: 20px;
+}
+
+.badge-azul {
+    background-color: var(--cor-azul);
+}
+
+/* Imagens e layout interno dos cards maiores */
+.destaque-conteudo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.2rem;
+    height: 100%;
+}
+
+.img-destaque {
+    width: 190px;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.img-card {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Botões */
+.botao {
+    display: inline-block;
+    margin-top: 0.5rem;
+    padding: 9px 18px;
+    background-color: var(--cor-azul);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    text-decoration: none;
+    cursor: pointer;
+    align-self: flex-start;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+.botao:hover {
+    background-color: #1d4ed8;
+}
+
+.botao:active {
+    transform: scale(0.96);
+}
+
+/* Formulário da página de contato */
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+    margin-top: 0.5rem;
+}
+
+.formulario label {
+    display: block;
+    margin-bottom: 4px;
+    font-weight: 500;
+}
+
+.formulario input,
+.formulario textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font: inherit;
+}
+
+.mensagem-sucesso {
+    color: #15803d;
+    font-weight: 500;
+}
+
+/* Modal centralizado (usado na página de Produtos) */
+.modal-container {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(15, 23, 42, 0.6);
+    z-index: 100;
+}
+
+.modal-container.show-modal {
+    display: block;
+}
+
+.modal {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #fff;
+    padding: 1.8rem;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 420px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+}
+
+.modal h2 {
+    margin-bottom: 0.6rem;
+    color: var(--cor-primaria);
+}
+
+.fechar-btn {
+    position: absolute;
+    top: 12px;
+    right: 14px;
+    background: transparent;
+    border: none;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    color: #64748b;
+}
+
+.rodape {
+    text-align: center;
+    padding: 1.5rem;
+    color: #64748b;
+    font-size: 0.9rem;
+}
+
+/* Adaptação para celular e telas menores */
+@media (max-width: 768px) {
+    .bento-home,
+    .bento-produtos,
+    .bento-contato {
+        grid-template-columns: 1fr;
+        grid-template-areas: none;
+    }
+
+    .card {
+        grid-area: auto;
+    }
+
+    .destaque-conteudo {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .img-destaque {
+        width: 100%;
+    }
+}

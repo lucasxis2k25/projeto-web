@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore - Contato</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+
+    <header class="topo">
+        <div class="topo-conteudo">
+            <a href="index.html" class="logo">Tech<span>Store</span></a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="produtos.html">Produtos</a></li>
+                    <li><a href="contato.html" class="ativo">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="titulo-pagina">
+            <h1>Sobre e Contato</h1>
+            <p>Entre em contato para tirar dúvidas sobre os produtos.</p>
+        </div>
+
+        <section class="bento-grid bento-contato">
+
+            <div class="card area-sobre">
+                <p class="etiqueta">Sobre a loja</p>
+                <h2>Quem somos</h2>
+                <p>A TechStore é uma loja focada em notebooks, fones e acessórios de informática para estudantes e uso no dia a dia, reunindo praticidade e preço justo.</p>
+            </div>
+
+            <div class="card card-azul area-clientes">
+                <h3>Retirada Rápida</h3>
+                <p>Compre pelo site e retire na loja física no mesmo dia sem pagar frete.</p>
+            </div>
+
+            <div class="card area-form">
+                <h2>Fale conosco</h2>
+                <form id="formContato" class="formulario">
+                    <div>
+                        <label for="nome">Nome</label>
+                        <input type="text" id="nome" placeholder="Seu nome" required>
+                    </div>
+                    <div>
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" placeholder="seuemail@email.com" required>
+                    </div>
+                    <div>
+                        <label for="mensagem">Mensagem</label>
+                        <textarea id="mensagem" rows="4" placeholder="Escreva sua dúvida..." required></textarea>
+                    </div>
+                    <button type="submit" class="botao">Enviar</button>
+                    <p id="retornoForm" class="mensagem-sucesso"></p>
+                </form>
+            </div>
+
+            <div class="card card-escuro area-nota">
+                <h3>Horário</h3>
+                <p>Segunda a Sexta: 9h às 18h</p>
+                <p>Sábado: 9h às 13h</p>
+            </div>
+
+            <div class="card area-endereco">
+                <p class="etiqueta">Localização</p>
+                <h3>Onde estamos</h3>
+                <p><strong>Endereço:</strong> Rua Vergueiro, 1200 - São Paulo, SP</p>
+                <p><strong>Telefone:</strong> (11) 99999-0000</p>
+                <p><strong>E-mail:</strong> contato@techstore.com.br</p>
+            </div>
+
+        </section>
+    </main>
+
+    <footer class="rodape">
+        TechStore - Trabalho Final de Programação Web
+    </footer>
+
+</body>
+</html>

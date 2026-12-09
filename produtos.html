@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore - Produtos</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+
+    <header class="topo">
+        <div class="topo-conteudo">
+            <a href="index.html" class="logo">Tech<span>Store</span></a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="produtos.html" class="ativo">Produtos</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="titulo-pagina">
+            <h1>Nossos Produtos</h1>
+            <p>Clique no botão de detalhes para ver as informações de cada item.</p>
+        </div>
+
+        <section class="bento-grid bento-produtos">
+
+            <div class="card area-prod1">
+                <span class="badge">Oferta</span>
+                <div class="destaque-conteudo">
+                    <div>
+                        <p class="etiqueta">Notebook</p>
+                        <h2>Notebook Slim 14"</h2>
+                        <p>16GB de RAM, SSD de 512GB e tela Full HD.</p>
+                        <p class="preco">R$ 4.290,00</p>
+                        <button type="button" class="botao"
+                            data-nome="Notebook Slim 14&quot;"
+                            data-preco="R$ 4.290,00"
+                            data-desc="Notebook leve em alumínio com 16GB de memória RAM, SSD de 512GB, teclado iluminado e entrada USB-C.">
+                            Ver detalhes
+                        </button>
+                    </div>
+                    <img src="img/notebook.jpg" alt="Notebook Slim" class="img-destaque">
+                </div>
+            </div>
+
+            <div class="card area-prod2">
+                <img src="img/fone.jpg" alt="Fone Over-Ear Pro" class="img-card">
+                <p class="etiqueta">Áudio</p>
+                <h3>Fone Over-Ear Pro</h3>
+                <p class="preco">R$ 350,00</p>
+                <button type="button" class="botao"
+                    data-nome="Fone Over-Ear Pro"
+                    data-preco="R$ 350,00"
+                    data-desc="Fone Bluetooth com cancelamento de ruído, microfone embutido e cabo auxiliar incluso.">
+                    Ver detalhes
+                </button>
+            </div>
+
+            <div class="card area-prod3">
+                <span class="badge badge-azul">Novo</span>
+                <img src="img/relogio.jpg" alt="Smartwatch Fit" class="img-card">
+                <p class="etiqueta">Relógio</p>
+                <h3>Smartwatch Fit</h3>
+                <p class="preco">R$ 490,00</p>
+                <button type="button" class="botao"
+                    data-nome="Smartwatch Fit"
+                    data-preco="R$ 490,00"
+                    data-desc="Relógio inteligente resistente à água, com contador de passos, monitor cardíaco e bateria de longa duração.">
+                    Ver detalhes
+                </button>
+            </div>
+
+            <div class="card area-prod4">
+                <p class="etiqueta">Acessório</p>
+                <h3>Adaptador Hub USB-C</h3>
+                <p>Saída HDMI, leitor de cartão SD e 3 entradas USB 3.0.</p>
+                <p class="preco">R$ 140,00</p>
+                <button type="button" class="botao"
+                    data-nome="Adaptador Hub USB-C"
+                    data-preco="R$ 140,00"
+                    data-desc="Adaptador compacto para conectar monitor HDMI, pen drives e cabo de rede no notebook.">
+                    Ver detalhes
+                </button>
+            </div>
+
+            <div class="card card-escuro area-prod5">
+                <p class="etiqueta">Combo</p>
+                <h3>Kit Estudo</h3>
+                <p>Notebook Slim 14" + Fone Over-Ear Pro com desconto no pacote.</p>
+                <p class="preco">R$ 4.490,00</p>
+                <button type="button" class="botao"
+                    data-nome="Kit Estudo"
+                    data-preco="R$ 4.490,00"
+                    data-desc="Pacote promocional contendo 1 Notebook Slim 14 polegadas + 1 Fone Over-Ear Pro com frete grátis.">
+                    Ver detalhes
+                </button>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- Modal de detalhes -->
+    <div class="modal-container" id="modal">
+        <div class="modal">
+            <button type="button" class="fechar-btn" id="fecharModal">X</button>
+            <h2 id="modalTitulo">Produto</h2>
+            <p id="modalDescricao"></p>
+            <p class="preco" id="modalPreco"></p>
+            <a href="contato.html" class="botao">Falar com a loja</a>
+        </div>
+    </div>
+
+    <footer class="rodape">
+        TechStore - Trabalho Final de Programação Web
+    </footer>
+
+</body>
+</html>
